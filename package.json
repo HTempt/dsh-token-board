@@ -1,8 +1,8 @@
 {
   "name": "dsh-token-board",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
-  "description": "Token usage dashboard for the DeepSeek Harness Web GUI (dsh web and DSH Desktop): metric cards, a heat calendar over 3/6/12 months or all history, click-through day detail with provider breakdown, provider and model rankings, and a dual-metric trend chart. Reads local session logs only; no network access.",
+  "description": "DeepSeek Harness Web GUI（dsh web 与 DSH Desktop）的 Token 用量仪表盘：指标卡、3/6/12 个月或全部历史的热力日历、点开任意一天看提供商明细、提供商与模型排行、双指标趋势图。只读本地会话日志，无网络访问。",
   "icon": "icon.svg",
   "main": "./lib/index.js",
   "exports": {
