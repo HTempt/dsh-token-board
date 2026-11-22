@@ -1,13 +1,24 @@
 # 发布到 npm
 
 包名：`dsh-token-board`（裸名，无 scope）
-当前版本：`0.2.0` —— **已发布**
+当前版本：`0.2.1` —— **已发布**
 发布地址：https://www.npmjs.com/package/dsh-token-board
 
 > **发布与推送需要明确指令**：默认只做本地提交，`git push`、`npm publish`、
 > 建 Release 都要用户说一声才做。约定见 [AGENTS.md](AGENTS.md)。
 
 ## 发布记录
+
+2026-11-22 发布 `0.2.1`（分布页三列断点修复 + npm 描述中文化），验证结果：
+
+| 项 | 值 |
+|---|---|
+| `dist-tags.latest` | `0.2.1` |
+| tarball shasum | `ccab9b6cf3421bdec2baa5870254b36f29d6f08f`（`npm pack --dry-run` 与 registry 回读一致） |
+| 包大小 | 290.9 kB（解包 615.8 kB，18 个文件） |
+| git | `release: 0.2.1` + tag `v0.2.1`（d06735b），已推送 `origin`（main 与 tag 同 commit） |
+| registry 回读 | `description` 已是中文；README 5 处版本引用均为 `0.2.1` |
+| 备注 | 本次代理 7897 端口失效但网络可直连 github.com，`git push` 未走代理直接成功 |
 
 2026-11-15 发布 `0.2.0`（运行时名称统一 + 提供商模型明细 + 旧名自动迁移），验证结果：
 
