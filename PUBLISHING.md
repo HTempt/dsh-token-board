@@ -14,8 +14,10 @@
 | 项 | 值 |
 |---|---|
 | `dist-tags.latest` | `0.2.2` |
+| tarball shasum | `e82dc06e2ff0a886cfa6bfaa3c52e5bed6ba8c18`（`npm pack --dry-run`、发布输出与 registry 回读一致） |
+| 包大小 | 291.6 kB（解包 617.5 kB，18 个文件） |
 | git | `release: 0.2.2` + tag `v0.2.2`，已推送 `origin` |
-| registry 回读 | `version=0.2.2`；tarball 含 `lib/client.js` 与 `lib/ledger-merge.js` 的修复 |
+| registry 回读 | `dist-tags.latest=0.2.2`，`dist.shasum` 与上表一致；`npm pack dsh-token-board@0.2.2` 解包后两处修复均在 |
 | 浏览器验证 | 侧边栏明细弹窗可打开/关闭/Esc/重复打开；离线复算官方账号命中缓存回到单份 |
 
 2026-11-22 发布 `0.2.1`（分布页三列断点修复 + npm 描述中文化），验证结果：
