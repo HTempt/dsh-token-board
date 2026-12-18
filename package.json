@@ -1,6 +1,6 @@
 {
   "name": "dsh-token-board",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "description": "DeepSeek Harness Web GUI（dsh web 与 DSH Desktop）的 Token 用量仪表盘：指标卡、3/6/12 个月或全部历史的热力日历、点开任意一天看提供商明细、提供商与模型排行、双指标趋势图。只读本地会话日志，无网络访问。",
   "icon": "icon.svg",
